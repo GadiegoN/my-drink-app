@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function SaboresPage() {
   return (
-    <main className="min-h-screen bg-black text-white">
+    <main className="min-h-screen bg-black text-white selection:bg-purple-500 selection:text-white">
       <Navbar />
 
       <section className="pt-40 pb-20 px-6">
